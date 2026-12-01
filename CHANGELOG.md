@@ -7,6 +7,17 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Cerberus, Chimera and Hermes on the Projects page, and the e-commerce system that was my graduation project.
+- The .NET Libraries project links to its documentation site.
+
+### Changed
+
+- The Projects page is split into Featured, Academic and Other projects. Featured lists Alexandria, Cerberus,
+  Chimera, .NET Libraries, Fortuna, Heimdall, Hermes and Maestro; Academic lists the e-commerce system and the
+  machine learning reconciliation MBA project.
+
 ## [1.5.1] - 2026-11-14
 
 ### Changed

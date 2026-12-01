@@ -5,7 +5,9 @@ import {
   getGroupTech,
   getProjectGroup,
   getTechFilter,
+  groupByCategory,
   matchesTechFilter,
+  projectCategories,
   projectGroups,
   projects,
   techFilters,
@@ -15,7 +17,13 @@ import type { ProjectGroup } from '@/types/project-group';
 const allProjects = [...projects, ...dotnetLibraries];
 
 function groupOf(repoNames: string[]): ProjectGroup {
-  return { slug: 'test', title: 'Test', overview: 'Test', projectRepoNames: repoNames };
+  return {
+    slug: 'test',
+    title: 'Test',
+    overview: 'Test',
+    category: 'other',
+    projectRepoNames: repoNames,
+  };
 }
 
 describe('the project catalogue', () => {
@@ -59,6 +67,34 @@ describe('the project catalogue', () => {
   it('given the .NET libraries group, when resolved, then it lists every .NET library', () => {
     const group = getProjectGroup('dotnet-libraries');
     expect(group && getGroupProjects(group)).toEqual(dotnetLibraries);
+  });
+});
+
+describe('groupByCategory', () => {
+  it('given every group, when sectioned, then each section has groups and keeps the catalogue order', () => {
+    const sections = groupByCategory(projectGroups);
+    expect(sections.map((s) => s.category.id)).toEqual(
+      projectCategories.map((c) => c.id),
+    );
+    for (const { category, groups } of sections) {
+      expect(groups, category.id).toEqual(
+        projectGroups.filter((g) => g.category === category.id),
+      );
+    }
+  });
+
+  it('given every group, when sectioned, then no group is left out', () => {
+    const sectioned = groupByCategory(projectGroups).flatMap((s) => s.groups);
+    expect(sectioned).toHaveLength(projectGroups.length);
+  });
+
+  it('given groups of one category, when sectioned, then the empty sections are left out', () => {
+    const academic = projectGroups.filter((g) => g.category === 'academic');
+    expect(groupByCategory(academic).map((s) => s.category.id)).toEqual(['academic']);
+  });
+
+  it('given no groups, when sectioned, then there is no section', () => {
+    expect(groupByCategory([])).toEqual([]);
   });
 });
 

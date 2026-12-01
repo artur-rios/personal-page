@@ -79,7 +79,8 @@ set the version label in the footer.
 
 - **Navigation links**: `src/lib/config.ts`
 - **Projects and project groups**: `src/lib/projects.ts`. Every group gets its own
-  page at `/projects/<slug>`.
+  page at `/projects/<slug>`, and its `category` puts it in the Featured, Academic
+  or Other section of the projects page.
 - **Technologies and cloud providers**: `src/components/tech-cards.tsx`
 
 ### Languages
