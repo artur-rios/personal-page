@@ -13,6 +13,7 @@ import {
   techFilters,
 } from './projects';
 import type { ProjectGroup } from '@/types/project-group';
+import { techCards } from '@/components/tech-cards';
 
 const allProjects = [...projects, ...dotnetLibraries];
 
@@ -171,6 +172,12 @@ describe('tech filters', () => {
     expect(matchesTechFilter(groupOf([python.repoName]), getTechFilter('rust')!)).toBe(
       false,
     );
+  });
+
+  it('given every technology card on the home page, when its projects link is read, then it names a known filter', () => {
+    for (const card of techCards.content) {
+      expect(getTechFilter(card.projectsFilter ?? null), card.text).toBeDefined();
+    }
   });
 
   it('given every filter, when compared, then each slug is unique', () => {

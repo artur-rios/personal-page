@@ -539,6 +539,12 @@ export function getGroupTech(group: ProjectGroup): string[] {
 /** Technologies the projects page can be narrowed to; the home page's tech cards link to these. */
 export const techFilters: TechFilter[] = [
   { slug: 'csharp', label: 'C#', tech: ['C#'] },
+  { slug: 'java', label: 'Java', tech: ['Java'] },
+  {
+    slug: 'javascript-typescript',
+    label: 'JavaScript / TypeScript',
+    tech: ['JavaScript', 'TypeScript'],
+  },
   { slug: 'python', label: 'Python', tech: ['Python'] },
   { slug: 'rust', label: 'Rust', tech: ['Rust'] },
   { slug: 'flutter-dart', label: 'Flutter / Dart', tech: ['Flutter', 'Dart'] },
