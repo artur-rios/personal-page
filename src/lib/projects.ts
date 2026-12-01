@@ -1,5 +1,5 @@
 import { Project } from '@/types/project';
-import { ProjectGroup } from '@/types/project-group';
+import { ProjectCategory, ProjectGroup } from '@/types/project-group';
 import { TechFilter } from '@/types/tech-filter';
 
 export const dotnetLibraries: Project[] = [
@@ -183,6 +183,39 @@ export const projects: Project[] = [
     tech: ['Dart', 'Flutter', 'FFI'],
   },
   {
+    title: 'Cerberus API',
+    description:
+      'The .NET API of Cerberus, an end-to-end encrypted vault for credentials, notes and other sensitive records. It stores only ciphertext and handles sharing and offline synchronization.',
+    ptDescription:
+      'A API .NET do Cerberus, um cofre com criptografia de ponta a ponta para credenciais, notas e outros registros sensíveis. Armazena apenas texto cifrado e cuida do compartilhamento e da sincronização offline.',
+    githubUrl: 'https://github.com/artur-rios/cerberus-api',
+    repoOwner: 'artur-rios',
+    repoName: 'cerberus-api',
+    tech: ['C#', 'ASP.NET Core', 'PostgreSQL'],
+  },
+  {
+    title: 'Cerberus UI',
+    description:
+      'The Flutter client of Cerberus, where the vault is opened: web, Windows, Linux and Android, with local encryption, offline sync and collection sharing.',
+    ptDescription:
+      'O cliente Flutter do Cerberus, onde o cofre é aberto: web, Windows, Linux e Android, com criptografia local, sincronização offline e compartilhamento de coleções.',
+    githubUrl: 'https://github.com/artur-rios/cerberus-ui',
+    repoOwner: 'artur-rios',
+    repoName: 'cerberus-ui',
+    tech: ['Dart', 'Flutter'],
+  },
+  {
+    title: 'Chimera',
+    description:
+      'A local-first, multilingual developer toolbox that converts, formats, compares and encodes data and generates synthetic test data, on the web, Windows, Linux and the command line.',
+    ptDescription:
+      'Uma caixa de ferramentas local-first e multilíngue para desenvolvedores, que converte, formata, compara e codifica dados e gera dados sintéticos de teste, na web, no Windows, no Linux e na linha de comando.',
+    githubUrl: 'https://github.com/artur-rios/chimera',
+    repoOwner: 'artur-rios',
+    repoName: 'chimera',
+    tech: ['Dart', 'Flutter', 'CLI'],
+  },
+  {
     title: 'CLI Utils',
     description:
       'A small CLI toolkit that runs on CMD, PowerShell or Bash, on Windows or Linux.',
@@ -203,6 +236,42 @@ export const projects: Project[] = [
     repoOwner: 'artur-rios',
     repoName: 'dotnet-tools',
     tech: ['PowerShell', 'Shell', 'Batch'],
+  },
+  {
+    title: 'E-commerce System API',
+    ptTitle: 'API do Sistema de E-commerce',
+    description:
+      'The back end of a multi-store e-commerce platform: users, stores, products, orders, payments, deliveries and cash flow.',
+    ptDescription:
+      'O back-end de uma plataforma de e-commerce multiloja: usuários, lojas, produtos, pedidos, pagamentos, entregas e fluxo de caixa.',
+    githubUrl: 'https://github.com/artur-rios/eocp-ecommerce-system-api',
+    repoOwner: 'artur-rios',
+    repoName: 'eocp-ecommerce-system-api',
+    tech: ['Java', 'Spring Boot', 'MySQL'],
+  },
+  {
+    title: 'E-commerce System E-mail Templates',
+    ptTitle: 'Templates de E-mail do Sistema de E-commerce',
+    description:
+      'The transactional HTML e-mails the e-commerce platform sends to customers and store owners.',
+    ptDescription:
+      'Os e-mails transacionais em HTML que a plataforma de e-commerce envia a clientes e lojistas.',
+    githubUrl: 'https://github.com/artur-rios/eocp-ecommerce-system-email-templates',
+    repoOwner: 'artur-rios',
+    repoName: 'eocp-ecommerce-system-email-templates',
+    tech: ['HTML', 'CSS', 'Foundation for Emails'],
+  },
+  {
+    title: 'E-commerce System UI',
+    ptTitle: 'Interface do Sistema de E-commerce',
+    description:
+      'The Angular front end of the e-commerce platform, for customers placing orders and for store owners managing stores, products and revenue.',
+    ptDescription:
+      'O front-end em Angular da plataforma de e-commerce, para clientes que fazem pedidos e para lojistas que gerenciam lojas, produtos e faturamento.',
+    githubUrl: 'https://github.com/artur-rios/eocp-ecommerce-system-ui',
+    repoOwner: 'artur-rios',
+    repoName: 'eocp-ecommerce-system-ui',
+    tech: ['TypeScript', 'Angular'],
   },
   {
     title: 'Fortuna API',
@@ -247,6 +316,17 @@ export const projects: Project[] = [
     repoOwner: 'artur-rios',
     repoName: 'heimdall-ui',
     tech: ['Dart', 'Flutter'],
+  },
+  {
+    title: 'Hermes API',
+    description:
+      "An internal HTTP service that sends plain text email on behalf of my other back ends, applying each project's own key, sender, recipients and limits.",
+    ptDescription:
+      'Um serviço HTTP interno que envia e-mails em texto simples em nome dos meus outros back-ends, aplicando a chave, o remetente, os destinatários e os limites de cada projeto.',
+    githubUrl: 'https://github.com/artur-rios/hermes-api',
+    repoOwner: 'artur-rios',
+    repoName: 'hermes-api',
+    tech: ['C#', 'ASP.NET Core', 'Mailgun'],
   },
   {
     title: 'Maestro',
@@ -294,6 +374,17 @@ export const projects: Project[] = [
   },
 ];
 
+/** The sections of the projects page, in the order they are shown. */
+export const projectCategories: {
+  id: ProjectCategory;
+  title: string;
+  ptTitle: string;
+}[] = [
+  { id: 'featured', title: 'Featured projects', ptTitle: 'Projetos em destaque' },
+  { id: 'academic', title: 'Academic projects', ptTitle: 'Projetos acadêmicos' },
+  { id: 'other', title: 'Other projects', ptTitle: 'Outros projetos' },
+];
+
 export const projectGroups: ProjectGroup[] = [
   {
     slug: 'alexandria',
@@ -303,44 +394,40 @@ export const projectGroups: ProjectGroup[] = [
     ptOverview:
       'Um sistema de biblioteca pessoal que indexa, organiza e disponibiliza arquivos de mídia e documentos.',
     docsUrl: 'https://docs.artur-rios.tech/alexandria-docs/',
+    category: 'featured',
     projectRepoNames: ['alexandria-api', 'alexandria-ui'],
   },
   {
-    slug: 'maestro',
-    title: 'Maestro',
+    slug: 'cerberus',
+    title: 'Cerberus',
     overview:
-      'A desktop application and CLI for designing and running AI-agent workflows.',
+      'An end-to-end encrypted vault for credentials, notes and any other sensitive record: a .NET API that stores only ciphertext, and the Flutter client where the vault is opened.',
     ptOverview:
-      'Uma aplicação desktop e CLI para desenhar e executar fluxos de trabalho de agentes de IA.',
-    projectRepoNames: ['maestro', 'maestro-cli'],
+      'Um cofre com criptografia de ponta a ponta para credenciais, notas e qualquer outro registro sensível: uma API .NET que armazena apenas texto cifrado e o cliente Flutter onde o cofre é aberto.',
+    docsUrl: 'https://docs.artur-rios.tech/cerberus-docs/',
+    category: 'featured',
+    projectRepoNames: ['cerberus-api', 'cerberus-ui'],
   },
   {
-    slug: 'cli-tools',
-    title: 'CLI Tools',
-    ptTitle: 'Ferramentas CLI',
+    slug: 'chimera',
+    title: 'Chimera',
     overview:
-      'A collection of cross-platform CLI toolkits for streamlining development workflows.',
+      'A local-first developer toolbox for converting, formatting, comparing and generating test data, on the web, the desktop and the command line.',
     ptOverview:
-      'Uma coleção de kits de ferramentas CLI multiplataforma para simplificar fluxos de trabalho.',
-    projectRepoNames: ['cli-utils', 'dotnet-tools', 'python-dotnet-tools'],
+      'Uma caixa de ferramentas local-first para desenvolvedores, que converte, formata e compara dados e gera dados de teste, na web, no desktop e na linha de comando.',
+    category: 'featured',
+    projectRepoNames: ['chimera'],
   },
   {
-    slug: 'ai-coding-skills',
-    title: 'AI Coding Skills',
-    overview: 'A collection of reusable agent skills for AI coding assistants.',
+    slug: 'dotnet-libraries',
+    title: '.NET Libraries',
+    ptTitle: 'Bibliotecas .NET',
+    overview: 'A family of open source libraries to speed up .NET development.',
     ptOverview:
-      'Uma coleção de skills reutilizáveis para assistentes de programação com IA.',
-    projectRepoNames: ['ai-coding-skills'],
-  },
-  {
-    slug: 'heimdall',
-    title: 'Heimdall',
-    overview:
-      'A centralized identity management system with scope-based multi-tenancy: an ASP.NET Core API and the Flutter application that drives it.',
-    ptOverview:
-      'Um sistema centralizado de gerenciamento de identidade com multi-tenancy baseado em escopos: uma API em ASP.NET Core e a aplicação Flutter que a utiliza.',
-    docsUrl: 'https://docs.artur-rios.tech/heimdall-docs/',
-    projectRepoNames: ['heimdall-api', 'heimdall-ui'],
+      'Uma família de bibliotecas open source para acelerar o desenvolvimento em .NET.',
+    docsUrl: 'https://docs.artur-rios.tech/dotnet-libraries/',
+    category: 'featured',
+    projectRepoNames: dotnetLibraries.map((l) => l.repoName),
   },
   {
     slug: 'fortuna',
@@ -350,25 +437,85 @@ export const projectGroups: ProjectGroup[] = [
     ptOverview:
       'Um sistema de finanças pessoais que reúne toda a sua vida financeira em um só lugar e a transforma em tabelas, gráficos e projeções.',
     docsUrl: 'https://docs.artur-rios.tech/fortuna-docs/',
+    category: 'featured',
     projectRepoNames: ['fortuna-api', 'fortuna-ui'],
+  },
+  {
+    slug: 'heimdall',
+    title: 'Heimdall',
+    overview:
+      'A centralized identity management system with scope-based multi-tenancy: an ASP.NET Core API and the Flutter application that drives it.',
+    ptOverview:
+      'Um sistema centralizado de gerenciamento de identidade com multi-tenancy baseado em escopos: uma API em ASP.NET Core e a aplicação Flutter que a utiliza.',
+    docsUrl: 'https://docs.artur-rios.tech/heimdall-docs/',
+    category: 'featured',
+    projectRepoNames: ['heimdall-api', 'heimdall-ui'],
+  },
+  {
+    slug: 'hermes',
+    title: 'Hermes',
+    overview:
+      'An internal service that sends email on behalf of my other back ends, with per-project keys, rules and limits.',
+    ptOverview:
+      'Um serviço interno que envia e-mails em nome dos meus outros back-ends, com chaves, regras e limites por projeto.',
+    category: 'featured',
+    projectRepoNames: ['hermes-api'],
+  },
+  {
+    slug: 'maestro',
+    title: 'Maestro',
+    overview:
+      'A desktop application and CLI for designing and running AI-agent workflows.',
+    ptOverview:
+      'Uma aplicação desktop e CLI para desenhar e executar fluxos de trabalho de agentes de IA.',
+    category: 'featured',
+    projectRepoNames: ['maestro', 'maestro-cli'],
+  },
+  {
+    slug: 'ecommerce-system',
+    title: 'E-commerce System',
+    ptTitle: 'Sistema de E-commerce',
+    overview:
+      "My graduation project for the Bachelor's Degree in Information Systems at the University of Mogi das Cruzes: a multi-store e-commerce platform.",
+    ptOverview:
+      'Meu trabalho de conclusão do bacharelado em Sistemas de Informação na Universidade de Mogi das Cruzes: uma plataforma de e-commerce multiloja.',
+    category: 'academic',
+    projectRepoNames: [
+      'eocp-ecommerce-system-api',
+      'eocp-ecommerce-system-ui',
+      'eocp-ecommerce-system-email-templates',
+    ],
   },
   {
     slug: 'ml-accounting-reconciliation',
     title: 'ML Accounting Reconciliation',
     ptTitle: 'Conciliação Contábil com ML',
-    overview: 'Automates financial reconciliation using supervised machine learning.',
+    overview:
+      'My MBA project in Software Engineering at USP/ESALQ: automating financial reconciliation with supervised machine learning.',
     ptOverview:
-      'Automatiza a conciliação financeira usando aprendizado de máquina supervisionado.',
+      'Meu trabalho de conclusão do MBA em Engenharia de Software na USP/ESALQ: a automação da conciliação financeira com aprendizado de máquina supervisionado.',
+    category: 'academic',
     projectRepoNames: ['ml-accounting-reconciliation'],
   },
   {
-    slug: 'dotnet-libraries',
-    title: '.NET Libraries',
-    ptTitle: 'Bibliotecas .NET',
-    overview: 'A family of open source libraries to speed up .NET development.',
+    slug: 'cli-tools',
+    title: 'CLI Tools',
+    ptTitle: 'Ferramentas CLI',
+    overview:
+      'A collection of cross-platform CLI toolkits for streamlining development workflows.',
     ptOverview:
-      'Uma família de bibliotecas open source para acelerar o desenvolvimento em .NET.',
-    projectRepoNames: dotnetLibraries.map((l) => l.repoName),
+      'Uma coleção de kits de ferramentas CLI multiplataforma para simplificar fluxos de trabalho.',
+    category: 'other',
+    projectRepoNames: ['cli-utils', 'dotnet-tools', 'python-dotnet-tools'],
+  },
+  {
+    slug: 'ai-coding-skills',
+    title: 'AI Coding Skills',
+    overview: 'A collection of reusable agent skills for AI coding assistants.',
+    ptOverview:
+      'Uma coleção de skills reutilizáveis para assistentes de programação com IA.',
+    category: 'other',
+    projectRepoNames: ['ai-coding-skills'],
   },
 ];
 
@@ -404,4 +551,16 @@ export function getTechFilter(slug: string | null): TechFilter | undefined {
 export function matchesTechFilter(group: ProjectGroup, filter: TechFilter): boolean {
   const tech = getGroupTech(group);
   return filter.tech.some((t) => tech.includes(t));
+}
+
+/** The groups of each section of the projects page, in order, leaving out sections with none. */
+export function groupByCategory(
+  groups: ProjectGroup[],
+): { category: (typeof projectCategories)[number]; groups: ProjectGroup[] }[] {
+  return projectCategories
+    .map((category) => ({
+      category,
+      groups: groups.filter((group) => group.category === category.id),
+    }))
+    .filter((section) => section.groups.length > 0);
 }

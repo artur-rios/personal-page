@@ -7,6 +7,19 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-01
+
+### Added
+
+- Cerberus, Chimera and Hermes on the Projects page, and the e-commerce system that was my graduation project.
+- The .NET Libraries project links to its documentation site.
+
+### Changed
+
+- The Projects page is split into Featured, Academic and Other projects. Featured lists Alexandria, Cerberus,
+  Chimera, .NET Libraries, Fortuna, Heimdall, Hermes and Maestro; Academic lists the e-commerce system and the
+  machine learning reconciliation MBA project.
+
 ## [1.5.1] - 2026-11-14
 
 ### Changed
@@ -112,7 +125,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Contact form messages containing `&`, `#` or line breaks reach the e-mail client intact.
 - A typo in the Portuguese description of Alexandria UI.
 
-[Unreleased]: https://github.com/artur-rios/personal-page/compare/v1.5.1...develop
+[Unreleased]: https://github.com/artur-rios/personal-page/compare/v1.6.0...develop
+[1.6.0]: https://github.com/artur-rios/personal-page/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/artur-rios/personal-page/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/artur-rios/personal-page/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/artur-rios/personal-page/compare/v1.3.0...v1.4.0
