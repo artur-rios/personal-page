@@ -5,6 +5,7 @@ import ProjectGroupCard from '@/components/project-group-card';
 import { useLanguage } from '@/components/lang-provider';
 import {
   getTechFilter,
+  groupByCategory,
   matchesTechFilter,
   projectGroups,
   techFilters,
@@ -66,7 +67,7 @@ export default function ProjectGroupList() {
   ];
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-10">
       <ul
         className="flex flex-wrap gap-2"
         aria-label={lang === 'pt' ? 'Filtrar por tecnologia' : 'Filter by technology'}
@@ -87,11 +88,25 @@ export default function ProjectGroupList() {
           );
         })}
       </ul>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
-        {groups.map((group) => (
-          <ProjectGroupCard key={group.slug} group={group} />
-        ))}
-      </div>
+      {groupByCategory(groups).map(({ category, groups: sectionGroups }) => (
+        <section
+          key={category.id}
+          aria-labelledby={`projects-${category.id}`}
+          className="space-y-6"
+        >
+          <h2
+            id={`projects-${category.id}`}
+            className="border-b pb-2 text-xl font-bold text-primary sm:text-2xl"
+          >
+            {lang === 'pt' ? category.ptTitle : category.title}
+          </h2>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:grid-cols-3">
+            {sectionGroups.map((group) => (
+              <ProjectGroupCard key={group.slug} group={group} />
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   );
 }
