@@ -7,6 +7,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- Orpheus, a music player for Windows, Linux and Android, among the featured projects on the Projects page.
+
 ## [1.7.0] - 2026-12-01
 
 ### Added
