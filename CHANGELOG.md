@@ -7,6 +7,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-01
+
 ### Added
 
 - Orpheus, a music player for Windows, Linux and Android, among the featured projects on the Projects page.
@@ -136,7 +138,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Contact form messages containing `&`, `#` or line breaks reach the e-mail client intact.
 - A typo in the Portuguese description of Alexandria UI.
 
-[Unreleased]: https://github.com/artur-rios/personal-page/compare/v1.7.0...develop
+[Unreleased]: https://github.com/artur-rios/personal-page/compare/v1.8.0...develop
+[1.8.0]: https://github.com/artur-rios/personal-page/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/artur-rios/personal-page/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/artur-rios/personal-page/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/artur-rios/personal-page/compare/v1.5.0...v1.5.1
