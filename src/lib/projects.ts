@@ -362,6 +362,17 @@ export const projects: Project[] = [
     tech: ['Python', 'Jupyter', 'Machine Learning'],
   },
   {
+    title: 'Orpheus',
+    description:
+      'A music player for Windows, Linux and Android that reads the audio files on the machine, names every track by its tags, shows synced lyrics and fills in tags from MusicBrainz.',
+    ptDescription:
+      'Um player de música para Windows, Linux e Android que lê os arquivos de áudio da máquina, nomeia cada faixa pelas suas tags, exibe letras sincronizadas e preenche tags a partir do MusicBrainz.',
+    githubUrl: 'https://github.com/artur-rios/orpheus',
+    repoOwner: 'artur-rios',
+    repoName: 'orpheus',
+    tech: ['Dart', 'Flutter'],
+  },
+  {
     title: 'Python Dotnet Tools',
     description:
       'A lightweight Python CLI that streamlines common .NET project workflows.',
@@ -470,6 +481,17 @@ export const projectGroups: ProjectGroup[] = [
       'Uma aplicação desktop e CLI para desenhar e executar fluxos de trabalho de agentes de IA.',
     category: 'featured',
     projectRepoNames: ['maestro', 'maestro-cli'],
+  },
+  {
+    slug: 'orpheus',
+    title: 'Orpheus',
+    overview:
+      'A music player for Windows, Linux and Android that plays the audio files already on the machine, with synced lyrics and tags filled in from MusicBrainz.',
+    ptOverview:
+      'Um player de música para Windows, Linux e Android que toca os arquivos de áudio já presentes na máquina, com letras sincronizadas e tags preenchidas a partir do MusicBrainz.',
+    docsUrl: 'https://docs.artur-rios.tech/orpheus/',
+    category: 'featured',
+    projectRepoNames: ['orpheus'],
   },
   {
     slug: 'ecommerce-system',
