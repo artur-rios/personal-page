@@ -27,12 +27,14 @@ export const techCards: ContentSection = {
       subtext: `Spring Framework | Hibernate`,
       icon: 'java',
       docUrl: 'https://docs.oracle.com/en/java/',
+      projectsFilter: 'java',
     },
     {
       text: `JavaScript / TypeScript`,
       subtext: `Node | Angular | React`,
       icon: 'javascript-typescript',
       docUrl: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
+      projectsFilter: 'javascript-typescript',
     },
     {
       text: `Python`,

@@ -7,6 +7,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- The Java and JavaScript / TypeScript cards on the home page have a See projects link, and the Projects page can be
+  filtered by those technologies.
+
 ## [1.6.0] - 2026-12-01
 
 ### Added
