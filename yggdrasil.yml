@@ -10,11 +10,11 @@
 
 checks:
   lint-and-build: # ci.yml's Lint and build: npm ci, lint, format:check, typecheck, build (Node 24, as the workflow)
-    image: node:26.14.0-alpine3.24@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
+    image: node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f
     run: ci/lint-and-build.sh
 
 # The part of the old Branch Policy workflow the common branch policy does not know: package.json carries the release's
 # version (ci/branch-policy.sh).
 branchPolicy:
-  image: alpine:3.24.4@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+  image: alpine:3.25.1@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
   run: sh ci/branch-policy.sh
